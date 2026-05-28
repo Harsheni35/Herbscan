@@ -1,0 +1,786 @@
+{
+  "Aloevera": {
+    "scientific_name": "Aloe barbadensis miller",
+    "benefits": "Helps with skin health and digestion.",
+    "usage": "The gel can be applied to burns or consumed as juice.",
+    "disadvantages": "Excessive consumption may cause diarrhea.",
+    "health_details": "Rich in Vitamins A, C, and E.",
+    "video_link": "https://www.youtube.com/results?search_query=aloe+vera+medicinal+plant+benefits"
+  },
+  "Amla": {
+    "scientific_name": "Phyllanthus emblica",
+    "benefits": "Boosts immunity and is good for hair growth.",
+    "usage": "Can be eaten raw or consumed as juice.",
+    "disadvantages": "Excessive consumption may cause acidity in some people.",
+    "health_details": "An excellent source of Vitamin C.",
+    "video_link": "https://www.youtube.com/results?search_query=amla+gooseberry+medicinal+benefits"
+  },
+  "Amruthaballi": {
+    "scientific_name": "Tinospora cordifolia",
+    "benefits": "Excellent for chronic fever and immunity (Giloy).",
+    "usage": "The stem can be made into a decoction and consumed.",
+    "disadvantages": "People with auto-immune diseases should avoid it.",
+    "health_details": "Helps in reducing blood sugar levels.",
+    "video_link": "https://www.youtube.com/results?search_query=giloy+tinospora+cordifolia+benefits"
+  },
+  "Arali": {
+    "scientific_name": "Nerium oleander",
+    "benefits": "Used in treating skin diseases and preparing heart medicines.",
+    "usage": "For external application only (under medical supervision).",
+    "disadvantages": "It is a deadly poison. Accidental ingestion can be fatal.",
+    "health_details": "Unsuitable for home use; handle with extreme care.",
+    "video_link": "https://www.youtube.com/results?search_query=nerium+oleander+medicinal+uses"
+  },
+  "Astma_weed": {
+    "scientific_name": "Euphorbia hirta",
+    "benefits": "Used as a remedy for respiratory disorders and asthma.",
+    "usage": "Leaves can be boiled in water and consumed.",
+    "disadvantages": "Excessive use may cause vomiting.",
+    "health_details": "Effective in clearing phlegm from the lungs.",
+    "video_link": "https://www.youtube.com/results?search_query=euphorbia+hirta+asthma+weed+benefits"
+  },
+  "Badipala": {
+    "scientific_name": "Erythrina variegata",
+    "benefits": "Corrects liver and menstrual disorders.",
+    "usage": "Leaf juice is used as medicine.",
+    "disadvantages": "Pregnant women should avoid it.",
+    "health_details": "An excellent remedy for rheumatic pains.",
+    "video_link": "https://www.youtube.com/results?search_query=erythrina+variegata+medicinal+uses"
+  },
+  "Balloon_Vine": {
+    "scientific_name": "Cardiospermum halicacabum",
+    "benefits": "Good for joint pain and nerve weakness (Mudakathan).",
+    "usage": "Leaves can be ground and added to dosa batter.",
+    "disadvantages": "May increase body heat.",
+    "health_details": "Helps relieve constipation.",
+    "video_link": "https://www.youtube.com/results?search_query=mudakathan+balloon+vine+benefits"
+  },
+  "Bamboo": {
+    "scientific_name": "Bambusoideae",
+    "benefits": "Helps in bone strengthening and treating kidney disorders.",
+    "usage": "Bamboo shoots are used as food.",
+    "disadvantages": "Eating raw bamboo shoots is toxic.",
+    "health_details": "Contains high fiber content.",
+    "video_link": "https://www.youtube.com/results?search_query=bamboo+plant+medicinal+health+benefits"
+  },
+  "Beans": {
+    "scientific_name": "Phaseolus vulgaris",
+    "benefits": "Controls blood sugar levels.",
+    "usage": "Can be cooked and eaten as food.",
+    "disadvantages": "May cause gas/flatulence in some people.",
+    "health_details": "Rich in protein and iron.",
+    "video_link": "https://www.youtube.com/results?search_query=beans+health+benefits+nutrition"
+  },
+  "Betel": {
+    "scientific_name": "Piper betle",
+    "benefits": "Stimulates digestion, relieves cold and cough.",
+    "usage": "Can be chewed after meals.",
+    "disadvantages": "Excessive consumption may cause mouth irritation.",
+    "health_details": "Contains antioxidant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=betel+leaf+piper+betle+medicinal+benefits"
+  },
+  "Bhrami": {
+    "scientific_name": "Bacopa monnieri",
+    "benefits": "Enhances memory and reduces stress.",
+    "usage": "Leaves can be ground and mixed with milk.",
+    "disadvantages": "People with a low heart rate should be cautious.",
+    "health_details": "Renews brain cells.",
+    "video_link": "https://www.youtube.com/results?search_query=brahmi+bacopa+monnieri+memory+benefits"
+  },
+  "Bringaraja": {
+    "scientific_name": "Eclipta prostrata",
+    "benefits": "Excellent for hair growth and liver health.",
+    "usage": "Can be boiled in oil for application or taken as powder.",
+    "disadvantages": "Since it is very cooling, it may cause a cold.",
+    "health_details": "Provides natural black color to hair.",
+    "video_link": "https://www.youtube.com/results?search_query=bhringraj+eclipta+prostrata+hair+benefits"
+  },
+  "Caricature": {
+    "scientific_name": "Graptophyllum pictum",
+    "benefits": "Used as medicine for piles and constipation.",
+    "usage": "Leaves can be boiled and the water can be consumed.",
+    "disadvantages": "Should not be used excessively without medical advice.",
+    "health_details": "Has anti-inflammatory properties.",
+    "video_link": "https://www.youtube.com/results?search_query=graptophyllum+pictum+caricature+plant+uses"
+  },
+  "Castor": {
+    "scientific_name": "Ricinus communis",
+    "benefits": "Helps relieve constipation and joint pains.",
+    "usage": "Its oil (castor oil) is used as medicine.",
+    "disadvantages": "The seeds are poisonous if eaten directly.",
+    "health_details": "Reduces body heat.",
+    "video_link": "https://www.youtube.com/results?search_query=castor+oil+plant+ricinus+communis+benefits"
+  },
+  "Catharanthus": {
+    "scientific_name": "Catharanthus roseus",
+    "benefits": "Used in the treatment of cancer and diabetes.",
+    "usage": "Flowers and leaves can be made into a decoction.",
+    "disadvantages": "May affect the nervous system; medical advice is essential.",
+    "health_details": "Helps in reducing blood pressure.",
+    "video_link": "https://www.youtube.com/results?search_query=catharanthus+roseus+periwinkle+medicinal+uses"
+  },
+  "Chakte": {
+    "scientific_name": "Cassia auriculata",
+    "benefits": "Reduces blood sugar and skin irritation (Avarampoo).",
+    "usage": "Dried flowers can be brewed as tea.",
+    "disadvantages": "People with very low blood sugar should avoid it.",
+    "health_details": "Improves skin complexion.",
+    "video_link": "https://www.youtube.com/results?search_query=avarampoo+cassia+auriculata+benefits"
+  },
+  "Chilly": {
+    "scientific_name": "Capsicum annuum",
+    "benefits": "Reduces pain and stimulates metabolism.",
+    "usage": "Added to food for flavor and spice.",
+    "disadvantages": "Excessive spice can cause ulcers and stomach irritation.",
+    "health_details": "Rich in Vitamins C and A.",
+    "video_link": "https://www.youtube.com/results?search_query=chilli+pepper+health+benefits"
+  },
+  "Citron lime (herelikai)": {
+    "scientific_name": "Citrus medica",
+    "benefits": "Relieves nausea, bile issues, and digestive disorders.",
+    "usage": "Can be made into pickles or beverages.",
+    "disadvantages": "May erode tooth enamel.",
+    "health_details": "Has antibacterial properties.",
+    "video_link": "https://www.youtube.com/results?search_query=citron+lime+citrus+medica+medicinal+benefits"
+  },
+  "Coffee": {
+    "scientific_name": "Coffea arabica",
+    "benefits": "Increases energy and improves concentration.",
+    "usage": "Consumed as a beverage.",
+    "disadvantages": "Excessive caffeine can cause insomnia and palpitations.",
+    "health_details": "Contains antioxidant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=coffee+plant+health+benefits"
+  },
+  "Common rue(naagdalli)": {
+    "scientific_name": "Ruta graveolens",
+    "benefits": "Medicine for nervous diseases and insect problems.",
+    "usage": "Leaf juice should be used in very small quantities.",
+    "disadvantages": "Pregnant women should avoid it as it poses a risk of miscarriage.",
+    "health_details": "Used as a medicine for epilepsy.",
+    "video_link": "https://www.youtube.com/results?search_query=ruta+graveolens+common+rue+medicinal+uses"
+  },
+  "Coriender": {
+    "scientific_name": "Coriandrum sativum",
+    "benefits": "Reduces cholesterol and aids digestion.",
+    "usage": "Added to food for garnishing and flavor.",
+    "disadvantages": "May cause allergies in some people.",
+    "health_details": "Controls blood sugar levels.",
+    "video_link": "https://www.youtube.com/results?search_query=coriander+health+benefits+medicinal"
+  },
+  "Curry": {
+    "scientific_name": "Murraya koenigii",
+    "benefits": "Good for eyesight and controls premature greying of hair.",
+    "usage": "Added to food during tempering.",
+    "disadvantages": "Excessive consumption may cause stomach bloating.",
+    "health_details": "Rich in iron and Vitamin A.",
+    "video_link": "https://www.youtube.com/results?search_query=curry+leaf+murraya+koenigii+health+benefits"
+  },
+  "Doddpathre": {
+    "scientific_name": "Coleus amboinicus",
+    "benefits": "Excellent remedy for cold, cough, and sore throat (Karpooravalli).",
+    "usage": "Leaves can be sauteed for juice or eaten as bajji.",
+    "disadvantages": "Excessive juice may cause stomach irritation.",
+    "health_details": "High antimicrobial capacity.",
+    "video_link": "https://www.youtube.com/results?search_query=karpooravalli+coleus+amboinicus+benefits"
+  },
+  "Drumstick": {
+    "scientific_name": "Moringa oleifera",
+    "benefits": "Excellent for vitality and bone strength.",
+    "usage": "Leaves, flowers, and fruit can all be cooked and eaten.",
+    "disadvantages": "Consuming the root part can sometimes be toxic.",
+    "health_details": "Rich in iron and calcium.",
+    "video_link": "https://www.youtube.com/results?search_query=moringa+drumstick+health+benefits"
+  },
+  "Ekka": {
+    "scientific_name": "Calotropis gigantea",
+    "benefits": "Remedy for joint pain and heel pain (Erukku).",
+    "usage": "Heated leaves can be tied over the painful areas.",
+    "disadvantages": "If the milky sap touches the eyes, it can cause blindness. Highly toxic.",
+    "health_details": "For external use only.",
+    "video_link": "https://www.youtube.com/results?search_query=calotropis+gigantea+erukku+medicinal+uses"
+  },
+  "Eucalyptus": {
+    "scientific_name": "Eucalyptus globulus",
+    "benefits": "Relieves cold, flu, and nasal congestion.",
+    "usage": "The oil can be added to water for steam inhalation.",
+    "disadvantages": "May cause irritation if applied directly to skin. Should not be ingested.",
+    "health_details": "Clears the respiratory tract.",
+    "video_link": "https://www.youtube.com/results?search_query=eucalyptus+plant+medicinal+benefits"
+  },
+  "Ganigale": {
+    "scientific_name": "Nerium indicum",
+    "benefits": "Helps heal skin wounds.",
+    "usage": "Roots and leaves are used as medicine (with advice).",
+    "disadvantages": "Like Arali, it is also toxic.",
+    "health_details": "Used in treatments for snake bites.",
+    "video_link": "https://www.youtube.com/results?search_query=nerium+indicum+medicinal+uses"
+  },
+  "Ganike": {
+    "scientific_name": "Solanum nigrum",
+    "benefits": "Heals stomach and mouth ulcers (Manathakkali).",
+    "usage": "Leaves can be boiled and eaten as greens.",
+    "disadvantages": "Eating unripe berries can cause stomach pain.",
+    "health_details": "Excellent for liver health.",
+    "video_link": "https://www.youtube.com/results?search_query=manathakkali+solanum+nigrum+benefits"
+  },
+  "Gasagase": {
+    "scientific_name": "Papaver somniferum",
+    "benefits": "Induces good sleep and reduces body heat.",
+    "usage": "Can be added to milk or used in cooking for flavor.",
+    "disadvantages": "Excessive consumption can cause addiction and drowsiness.",
+    "health_details": "Provides mental peace.",
+    "video_link": "https://www.youtube.com/results?search_query=poppy+seeds+gasagase+health+benefits"
+  },
+  "Ginger": {
+    "scientific_name": "Zingiber officinale",
+    "benefits": "Excellent for digestion, nausea, and cold.",
+    "usage": "Can be added to tea or food.",
+    "disadvantages": "Excessive consumption may cause heartburn.",
+    "health_details": "Rich in anti-inflammatory properties.",
+    "video_link": "https://www.youtube.com/results?search_query=ginger+medicinal+benefits+digestion"
+  },
+  "Globe Amarnath": {
+    "scientific_name": "Gomphrena globosa",
+    "benefits": "Controls kidney disorders and blood pressure.",
+    "usage": "Flowers can be made into a decoction.",
+    "disadvantages": "May cause diarrhea in some people.",
+    "health_details": "Contains anti-cancer properties.",
+    "video_link": "https://www.youtube.com/results?search_query=gomphrena+globosa+globe+amaranth+benefits"
+  },
+  "Guava": {
+    "scientific_name": "Psidium guajava",
+    "benefits": "Controls diabetes and relieves constipation.",
+    "usage": "Can be eaten as a fruit; leaves can be boiled for mouthwash.",
+    "disadvantages": "Eating too much at night may cause a cold.",
+    "health_details": "Contains more Vitamin C than an apple.",
+    "video_link": "https://www.youtube.com/results?search_query=guava+leaf+medicinal+benefits"
+  },
+  "Henna": {
+    "scientific_name": "Lawsonia inermis",
+    "benefits": "Reduces body heat and acts as a disinfectant (Marudhani).",
+    "usage": "Ground paste can be applied to hands and hair.",
+    "disadvantages": "People with asthma should avoid its strong scent.",
+    "health_details": "Prevents nail infections.",
+    "video_link": "https://www.youtube.com/results?search_query=henna+lawsonia+inermis+medicinal+benefits"
+  },
+  "Hibiscus": {
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "benefits": "Good for hair health and reduces blood pressure.",
+    "usage": "Flowers can be consumed as tea or boiled in hair oil.",
+    "disadvantages": "Pregnant women and those on hormone therapy should avoid it.",
+    "health_details": "Regulates heart rate.",
+    "video_link": "https://www.youtube.com/results?search_query=hibiscus+flower+health+benefits"
+  },
+  "Honge": {
+    "scientific_name": "Pongamia pinnata",
+    "benefits": "Remedy for skin diseases and insect bites (Pungam).",
+    "usage": "The oil is used in skin treatments.",
+    "disadvantages": "The oil should not be ingested.",
+    "health_details": "Twigs can be chewed for toothache.",
+    "video_link": "https://www.youtube.com/results?search_query=pongamia+pinnata+honge+medicinal+uses"
+  },
+  "Insulin": {
+    "scientific_name": "Costus igneus",
+    "benefits": "Rapidly reduces blood sugar levels.",
+    "usage": "One leaf can be chewed per day.",
+    "disadvantages": "Excessive consumption can cause sugar levels to drop too low (Hypoglycemia).",
+    "health_details": "A boon for diabetic patients.",
+    "video_link": "https://www.youtube.com/results?search_query=insulin+plant+costus+igneus+diabetes"
+  },
+  "Jackfruit": {
+    "scientific_name": "Artocarpus heterophyllus",
+    "benefits": "Increases energy and regulates thyroid secretion.",
+    "usage": "Consumed as a fruit.",
+    "disadvantages": "Excessive consumption causes gas and digestive issues.",
+    "health_details": "Rich in potassium.",
+    "video_link": "https://www.youtube.com/results?search_query=jackfruit+health+benefits+medicinal"
+  },
+  "Jasmine": {
+    "scientific_name": "Jasminum",
+    "benefits": "Reduces stress and helps heal wounds.",
+    "usage": "Flowers can be consumed as tea or worn for fragrance.",
+    "disadvantages": "May trigger headaches in some people.",
+    "health_details": "Has disinfectant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=jasmine+flower+medicinal+benefits"
+  },
+  "Kambajala": {
+    "scientific_name": "Pisonia alba",
+    "benefits": "Medicine for diabetes and rheumatic pain.",
+    "usage": "Leaves can be cooked as greens.",
+    "disadvantages": "Excessive use may cause diarrhea.",
+    "health_details": "Prevents bone erosion.",
+    "video_link": "https://www.youtube.com/results?search_query=pisonia+alba+lettuce+tree+medicinal+uses"
+  },
+  "Kasambruga": {
+    "scientific_name": "Cassia sophera",
+    "benefits": "Used in the treatment of cough and asthma.",
+    "usage": "Leaf juice is used as medicine.",
+    "disadvantages": "Overuse can be toxic.",
+    "health_details": "Has antimicrobial capacity.",
+    "video_link": "https://www.youtube.com/results?search_query=cassia+sophera+medicinal+uses"
+  },
+  "Kohlrabi": {
+    "scientific_name": "Brassica oleracea",
+    "benefits": "Helps in weight loss and builds immunity (Noolkol).",
+    "usage": "Cooked as a vegetable.",
+    "disadvantages": "People with thyroid issues should consult a doctor before eating.",
+    "health_details": "Rich in fiber and Vitamin B6.",
+    "video_link": "https://www.youtube.com/results?search_query=kohlrabi+noolkol+health+benefits"
+  },
+  "Lantana": {
+    "scientific_name": "Lantana camara",
+    "benefits": "Used as a disinfectant and to reduce swelling.",
+    "usage": "Leaf juice is applied to external wounds.",
+    "disadvantages": "The berries are toxic. Leaves can cause itching.",
+    "health_details": "It is poisonous to livestock.",
+    "video_link": "https://www.youtube.com/results?search_query=lantana+camara+medicinal+uses"
+  },
+  "Lemon": {
+    "scientific_name": "Citrus limon",
+    "benefits": "Prevents kidney stones and aids digestion.",
+    "usage": "Used as juice or squeezed into food.",
+    "disadvantages": "Direct contact with teeth can damage enamel.",
+    "health_details": "Contains high Vitamin C.",
+    "video_link": "https://www.youtube.com/results?search_query=lemon+health+benefits+medicinal"
+  },
+  "Lemongrass": {
+    "scientific_name": "Cymbopogon",
+    "benefits": "Reduces fever and stress.",
+    "usage": "Can be added to tea.",
+    "disadvantages": "Pregnant women should avoid it.",
+    "health_details": "Contains antifungal properties.",
+    "video_link": "https://www.youtube.com/results?search_query=lemongrass+medicinal+health+benefits"
+  },
+  "Malabar_Nut": {
+    "scientific_name": "Justicia adhatoda",
+    "benefits": "Medicine for chronic cold, cough, and blood pressure (Adhatoda).",
+    "usage": "Leaves can be made into a decoction.",
+    "disadvantages": "Excessive consumption may cause vomiting.",
+    "health_details": "Excellent for lung health.",
+    "video_link": "https://www.youtube.com/results?search_query=adhatoda+malabar+nut+justicia+benefits"
+  },
+  "Malabar_Spinach": {
+    "scientific_name": "Basella alba",
+    "benefits": "Relieves constipation and cools the body (Pasalai Keerai).",
+    "usage": "Cooked as greens.",
+    "disadvantages": "People with kidney stones should avoid it (high in oxalates).",
+    "health_details": "Cures anemia.",
+    "video_link": "https://www.youtube.com/results?search_query=malabar+spinach+basella+alba+benefits"
+  },
+  "Mango": {
+    "scientific_name": "Mangifera indica",
+    "benefits": "Improves eyesight and prevents cancer.",
+    "usage": "Eaten as a fruit; leaves can be used for diabetes treatment.",
+    "disadvantages": "Excessive consumption causes body heat and boils.",
+    "health_details": "Known as the King of Fruits.",
+    "video_link": "https://www.youtube.com/results?search_query=mango+leaf+medicinal+benefits"
+  },
+  "Marigold": {
+    "scientific_name": "Tagetes",
+    "benefits": "Heals wounds and good for eye health.",
+    "usage": "Flower petals can be consumed as tea.",
+    "disadvantages": "May cause skin irritation in some.",
+    "health_details": "Has disinfectant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=marigold+tagetes+medicinal+benefits"
+  },
+  "Mint": {
+    "scientific_name": "Mentha",
+    "benefits": "Removes bad breath and improves digestion.",
+    "usage": "Used in chutneys, tea, or added to food.",
+    "disadvantages": "People with acid reflux should avoid it.",
+    "health_details": "Provides great freshness.",
+    "video_link": "https://www.youtube.com/results?search_query=mint+leaves+health+benefits+medicinal"
+  },
+  "Neem": {
+    "scientific_name": "Azadirachta indica",
+    "benefits": "Excellent disinfectant and blood purifier.",
+    "usage": "Leaves can be ground for application or a small amount eaten on an empty stomach.",
+    "disadvantages": "Excessive consumption can affect the kidneys.",
+    "health_details": "A single medicine for many diseases.",
+    "video_link": "https://www.youtube.com/results?search_query=neem+leaf+medicinal+benefits"
+  },
+  "Nelavembu": {
+    "scientific_name": "Andrographis paniculata",
+    "benefits": "Excellent medicine for viral fevers like Dengue.",
+    "usage": "The powder is made into a decoction.",
+    "disadvantages": "Taste is very bitter; excessive intake can cause nausea.",
+    "health_details": "Protects liver health.",
+    "video_link": "https://www.youtube.com/results?search_query=nelavembu+andrographis+paniculata+benefits"
+  },
+  "Nerale": {
+    "scientific_name": "Syzygium cumini",
+    "benefits": "Controls diabetes and purifies blood (Jamun).",
+    "usage": "Eaten as a fruit; seed powder can be consumed.",
+    "disadvantages": "Eating on an empty stomach may cause throat irritation.",
+    "health_details": "Rich in iron.",
+    "video_link": "https://www.youtube.com/results?search_query=jamun+syzygium+cumini+diabetes+benefits"
+  },
+  "Nooni": {
+    "scientific_name": "Morinda citrifolia",
+    "benefits": "Medicine for joint pain, cancer, and asthma.",
+    "usage": "Consumed as juice.",
+    "disadvantages": "People with kidney problems should avoid it (high in potassium).",
+    "health_details": "Increases body energy.",
+    "video_link": "https://www.youtube.com/results?search_query=noni+morinda+citrifolia+health+benefits"
+  },
+  "Onion": {
+    "scientific_name": "Allium cepa",
+    "benefits": "Reduces blood pressure and stimulates hair growth.",
+    "usage": "Added to cooking; juice can be applied to hair.",
+    "disadvantages": "Causes bad breath and heartburn in some.",
+    "health_details": "Contains antioxidant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=onion+medicinal+health+benefits"
+  },
+  "Padri": {
+    "scientific_name": "Stereospermum chelonoides",
+    "benefits": "Remedy for fever and respiratory diseases.",
+    "usage": "Roots and bark are made into a decoction.",
+    "disadvantages": "Excessive use causes stomach disorders.",
+    "health_details": "Helps relieve rheumatic pain.",
+    "video_link": "https://www.youtube.com/results?search_query=stereospermum+chelonoides+padri+medicinal+uses"
+  },
+  "Palak(Spinach)": {
+    "scientific_name": "Spinacia oleracea",
+    "benefits": "Cures anemia and is good for bone strength.",
+    "usage": "Cooked as greens.",
+    "disadvantages": "Excessive consumption may lead to kidney stones.",
+    "health_details": "Very high iron content.",
+    "video_link": "https://www.youtube.com/results?search_query=spinach+palak+health+benefits"
+  },
+  "Papaya": {
+    "scientific_name": "Carica papaya",
+    "benefits": "Increases blood platelets and aids digestion.",
+    "usage": "Eaten as a fruit; leaf juice is good for Dengue fever.",
+    "disadvantages": "Unripe fruit may cause miscarriage.",
+    "health_details": "Rich in Vitamin A.",
+    "video_link": "https://www.youtube.com/results?search_query=papaya+leaf+dengue+health+benefits"
+  },
+  "Parijatha": {
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "benefits": "Relieves joint pain and severe fever.",
+    "usage": "Leaves can be boiled and the water consumed.",
+    "disadvantages": "Excessive bitterness may cause vomiting.",
+    "health_details": "Its night-blooming flowers have medicinal value.",
+    "video_link": "https://www.youtube.com/results?search_query=parijatha+nyctanthes+arbor+tristis+benefits"
+  },
+  "Pea": {
+    "scientific_name": "Pisum sativum",
+    "benefits": "Good for heart health and helps in weight loss.",
+    "usage": "Added to food.",
+    "disadvantages": "Causes excessive gas.",
+    "health_details": "Rich in protein and fiber.",
+    "video_link": "https://www.youtube.com/results?search_query=green+peas+health+benefits+nutrition"
+  },
+  "Pepper": {
+    "scientific_name": "Piper nigrum",
+    "benefits": "Relieves cold and cough, stimulates digestion.",
+    "usage": "Added to food for spice.",
+    "disadvantages": "Excessive consumption causes stomach irritation.",
+    "health_details": "Known as Black Gold.",
+    "video_link": "https://www.youtube.com/results?search_query=black+pepper+piper+nigrum+medicinal+benefits"
+  },
+  "Pomoegranate": {
+    "scientific_name": "Punica granatum",
+    "benefits": "Excellent for blood production and protects the heart.",
+    "usage": "Eaten as a fruit or juice.",
+    "disadvantages": "May cause a cold in some people.",
+    "health_details": "Rich in iron.",
+    "video_link": "https://www.youtube.com/results?search_query=pomegranate+health+benefits+medicinal"
+  },
+  "Pumpkin": {
+    "scientific_name": "Cucurbita",
+    "benefits": "Good for eyesight and improves kidney health.",
+    "usage": "Used in cooking; seeds are very healthy.",
+    "disadvantages": "May cause allergies in some.",
+    "health_details": "Rich in Beta Carotene.",
+    "video_link": "https://www.youtube.com/results?search_query=pumpkin+leaf+health+benefits+medicinal"
+  },
+  "Raddish": {
+    "scientific_name": "Raphanus sativus",
+    "benefits": "Dissolves kidney stones and purifies blood.",
+    "usage": "Used in salads or cooking.",
+    "disadvantages": "Causes gas and strong odor.",
+    "health_details": "Reduces body heat.",
+    "video_link": "https://www.youtube.com/results?search_query=radish+medicinal+health+benefits"
+  },
+  "Rose": {
+    "scientific_name": "Rosa",
+    "benefits": "Helps in skin glow and reduces stress.",
+    "usage": "Used as rose water or tea.",
+    "disadvantages": "People with allergies should avoid it.",
+    "health_details": "Has cooling properties.",
+    "video_link": "https://www.youtube.com/results?search_query=rose+petals+medicinal+health+benefits"
+  },
+  "Sampige": {
+    "scientific_name": "Michelia champaca",
+    "benefits": "Reduces fever and menstrual pain.",
+    "usage": "The bark can be boiled and consumed (under medical supervision).",
+    "disadvantages": "Pregnant women should avoid it due to miscarriage risk.",
+    "health_details": "Fragrant and medicinal.",
+    "video_link": "https://www.youtube.com/results?search_query=michelia+champaca+sampige+medicinal+uses"
+  },
+  "Sapota": {
+    "scientific_name": "Manilkara zapota",
+    "benefits": "Provides instant energy and strengthens bones.",
+    "usage": "Eaten as a fruit.",
+    "disadvantages": "Diabetic patients should eat less due to high sugar content.",
+    "health_details": "Rich in fiber and Vitamin A.",
+    "video_link": "https://www.youtube.com/results?search_query=sapota+chikoo+health+benefits"
+  },
+  "Seethaashoka": {
+    "scientific_name": "Saraca asoca",
+    "benefits": "Corrects uterine disorders in women.",
+    "usage": "The bark can be boiled in water and consumed.",
+    "disadvantages": "Excessive use may cause constipation.",
+    "health_details": "An excellent medicine to aid conception.",
+    "video_link": "https://www.youtube.com/results?search_query=saraca+asoca+ashoka+tree+medicinal+benefits"
+  },
+  "Seethapala": {
+    "scientific_name": "Annona squamosa",
+    "benefits": "Relieves anemia and provides muscle strength (Custard Apple).",
+    "usage": "Eaten as a fruit.",
+    "disadvantages": "The seeds are toxic and should not touch the eyes.",
+    "health_details": "Rich in Vitamins C and B.",
+    "video_link": "https://www.youtube.com/results?search_query=custard+apple+annona+squamosa+benefits"
+  },
+  "Spinach1": {
+    "scientific_name": "Spinacia oleracea",
+    "benefits": "Improves eyesight and is good for brain health.",
+    "usage": "Cooked as greens.",
+    "disadvantages": "People with thyroid problems should be cautious.",
+    "health_details": "A storehouse of nutrients.",
+    "video_link": "https://www.youtube.com/results?search_query=spinach+health+benefits+nutrition"
+  },
+  "Tamarind": {
+    "scientific_name": "Tamarindus indica",
+    "benefits": "Stimulates digestion and reduces liver fat.",
+    "usage": "Used in cooking for sour taste.",
+    "disadvantages": "Excessive consumption can affect tooth enamel and the stomach.",
+    "health_details": "Contains Vitamin C.",
+    "video_link": "https://www.youtube.com/results?search_query=tamarind+medicinal+health+benefits"
+  },
+  "Taro": {
+    "scientific_name": "Colocasia esculenta",
+    "benefits": "Controls blood sugar and is good for digestion (Arbi).",
+    "usage": "Cooked and eaten.",
+    "disadvantages": "Eating it raw is toxic and causes itching.",
+    "health_details": "A high-energy food.",
+    "video_link": "https://www.youtube.com/results?search_query=taro+colocasia+arbi+health+benefits"
+  },
+  "Tecoma": {
+    "scientific_name": "Tecoma stans",
+    "benefits": "Used to control diabetes.",
+    "usage": "Leaves can be made into a decoction.",
+    "disadvantages": "Pregnant women should avoid it.",
+    "health_details": "Contains antifungal capacity.",
+    "video_link": "https://www.youtube.com/results?search_query=tecoma+stans+yellow+bells+medicinal+uses"
+  },
+  "Thumbe": {
+    "scientific_name": "Leucas aspera",
+    "benefits": "Medicine for snake bites and insect bites.",
+    "usage": "Leaf juice is traditionally applied as a nasal drop.",
+    "disadvantages": "Should not be used without expert supervision.",
+    "health_details": "Relieves common cold.",
+    "video_link": "https://www.youtube.com/results?search_query=leucas+aspera+thumbe+medicinal+uses"
+  },
+  "Tomato": {
+    "scientific_name": "Solanum lycopersicum",
+    "benefits": "Prevents heart diseases and helps in skin glow.",
+    "usage": "Used in cooking or salads.",
+    "disadvantages": "People with kidney stones should avoid the seeds.",
+    "health_details": "Rich in Lycopene, an antioxidant.",
+    "video_link": "https://www.youtube.com/results?search_query=tomato+leaf+health+benefits+medicinal"
+  },
+  "Tulsi": {
+    "scientific_name": "Ocimum tenuiflorum",
+    "benefits": "Medicine for cough, cold, and respiratory disorders.",
+    "usage": "Can be chewed raw or added to tea.",
+    "disadvantages": "Chewing too much can damage enamel (due to mercury content).",
+    "health_details": "The Queen of medicinal herbs.",
+    "video_link": "https://www.youtube.com/results?search_query=tulsi+holy+basil+medicinal+benefits"
+  },
+  "Turmeric": {
+    "scientific_name": "Curcuma longa",
+    "benefits": "Excellent disinfectant, reduces swelling and pain.",
+    "usage": "Can be mixed in milk or added to food.",
+    "disadvantages": "Excessive use can cause digestive problems.",
+    "health_details": "Contains a chemical called Curcumin.",
+    "video_link": "https://www.youtube.com/results?search_query=turmeric+curcumin+health+benefits"
+  },
+  "ashoka": {
+    "scientific_name": "Polyalthia longifolia",
+    "benefits": "Grown for beauty and shade; bark is used as medicine.",
+    "usage": "Its bark is used in traditional medicine.",
+    "disadvantages": "Medical advice is necessary before consumption.",
+    "health_details": "Has anti-inflammatory properties.",
+    "video_link": "https://www.youtube.com/results?search_query=polyalthia+longifolia+ashoka+tree+uses"
+  },
+  "camphor": {
+    "scientific_name": "Cinnamomum camphora",
+    "benefits": "Acts as a pain reliever and helps with respiratory issues.",
+    "usage": "Should be used only as an external application (oil).",
+    "disadvantages": "Ingestion is toxic and life-threatening.",
+    "health_details": "Reduces body heat.",
+    "video_link": "https://www.youtube.com/results?search_query=camphor+plant+cinnamomum+medicinal+uses"
+  },
+  "kamakasturi": {
+    "scientific_name": "Ocimum basilicum",
+    "benefits": "Reduces body heat and is good for kidney health (Sabja seeds).",
+    "usage": "Soaked seeds can be added to cool drinks.",
+    "disadvantages": "Seeds should not be eaten before they are fully soaked.",
+    "health_details": "Provides mental peace.",
+    "video_link": "https://www.youtube.com/results?search_query=sabja+seeds+sweet+basil+health+benefits"
+  },
+  "kepala": {
+    "scientific_name": "Ixora coccinea",
+    "benefits": "Medicine for skin diseases and diarrhea.",
+    "usage": "Roots and flowers are used as medicine.",
+    "disadvantages": "Excessive use can trigger vomiting.",
+    "health_details": "Has disinfectant properties.",
+    "video_link": "https://www.youtube.com/results?search_query=ixora+coccinea+kepala+medicinal+uses"
+  },
+  "Amruta_Balli": {
+    "scientific_name": "Tinospora cordifolia",
+    "benefits": "Excellent for chronic fever and immunity (Giloy).",
+    "usage": "The stem can be made into a decoction and consumed.",
+    "disadvantages": "People with auto-immune diseases should avoid it.",
+    "health_details": "Helps in reducing blood sugar levels.",
+    "video_link": "https://www.youtube.com/results?search_query=giloy+tinospora+cordifolia+benefits"
+  },
+  "Brahmi": {
+    "scientific_name": "Bacopa monnieri",
+    "benefits": "Enhances memory and reduces stress.",
+    "usage": "Leaves can be ground and mixed with milk.",
+    "disadvantages": "People with a low heart rate should be cautious.",
+    "health_details": "Renews brain cells.",
+    "video_link": "https://www.youtube.com/results?search_query=brahmi+bacopa+monnieri+memory+benefits"
+  },
+  "Curry_Leaf": {
+    "scientific_name": "Murraya koenigii",
+    "benefits": "Good for eyesight and controls premature greying of hair.",
+    "usage": "Added to food during tempering.",
+    "disadvantages": "Excessive consumption may cause stomach bloating.",
+    "health_details": "Rich in iron and Vitamin A.",
+    "video_link": "https://www.youtube.com/results?search_query=curry+leaf+murraya+koenigii+health+benefits"
+  },
+  "Doddapatre": {
+    "scientific_name": "Coleus amboinicus",
+    "benefits": "Excellent remedy for cold, cough, and sore throat (Karpooravalli).",
+    "usage": "Leaves can be sauteed for juice or eaten as bajji.",
+    "disadvantages": "Excessive juice may cause stomach irritation.",
+    "health_details": "High antimicrobial capacity.",
+    "video_link": "https://www.youtube.com/results?search_query=karpooravalli+coleus+amboinicus+benefits"
+  },
+  "Gauva": {
+    "scientific_name": "Psidium guajava",
+    "benefits": "Controls diabetes and relieves constipation.",
+    "usage": "Can be eaten as a fruit; leaves can be boiled for mouthwash.",
+    "disadvantages": "Eating too much at night may cause a cold.",
+    "health_details": "Contains more Vitamin C than an apple.",
+    "video_link": "https://www.youtube.com/results?search_query=guava+leaf+medicinal+benefits"
+  },
+  "Lemon_grass": {
+    "scientific_name": "Cymbopogon citratus",
+    "benefits": "Reduces fever and stress.",
+    "usage": "Can be added to tea.",
+    "disadvantages": "Pregnant women should avoid it.",
+    "health_details": "Contains antifungal properties.",
+    "video_link": "https://www.youtube.com/results?search_query=lemongrass+medicinal+health+benefits"
+  },
+  "Nagadali": {
+    "scientific_name": "Ruta graveolens",
+    "benefits": "Medicine for nervous diseases and insect problems.",
+    "usage": "Leaf juice should be used in very small quantities.",
+    "disadvantages": "Pregnant women should avoid it as it poses a risk of miscarriage.",
+    "health_details": "Used as a medicine for epilepsy.",
+    "video_link": "https://www.youtube.com/results?search_query=ruta+graveolens+common+rue+medicinal+uses"
+  },
+  "Pappaya": {
+    "scientific_name": "Carica papaya",
+    "benefits": "Increases blood platelets and aids digestion.",
+    "usage": "Eaten as a fruit; leaf juice is good for Dengue fever.",
+    "disadvantages": "Unripe fruit may cause miscarriage.",
+    "health_details": "Rich in Vitamin A.",
+    "video_link": "https://www.youtube.com/results?search_query=papaya+leaf+dengue+health+benefits"
+  },
+  "Pomegranate": {
+    "scientific_name": "Punica granatum",
+    "benefits": "Excellent for blood production and protects the heart.",
+    "usage": "Eaten as a fruit or juice.",
+    "disadvantages": "May cause a cold in some people.",
+    "health_details": "Rich in iron and antioxidants.",
+    "video_link": "https://www.youtube.com/results?search_query=pomegranate+health+benefits+medicinal"
+  },
+  "Tulasi": {
+    "scientific_name": "Ocimum tenuiflorum",
+    "benefits": "Medicine for cough, cold, and respiratory disorders.",
+    "usage": "Can be chewed raw or added to tea.",
+    "disadvantages": "Chewing too much can damage enamel (due to mercury content).",
+    "health_details": "The Queen of medicinal herbs.",
+    "video_link": "https://www.youtube.com/results?search_query=tulsi+holy+basil+medicinal+benefits"
+  },
+  "Ashwagandha": {
+    "scientific_name": "Withania somnifera",
+    "benefits": "Reduces stress, boosts energy, and improves brain function.",
+    "usage": "Root powder can be mixed with milk and consumed daily.",
+    "disadvantages": "Pregnant women and people with thyroid disorders should avoid it.",
+    "health_details": "An adaptogen that regulates cortisol (stress hormone) levels.",
+    "video_link": "https://www.youtube.com/results?search_query=ashwagandha+withania+somnifera+health+benefits"
+  },
+  "Avacado": {
+    "scientific_name": "Persea americana",
+    "benefits": "Good for heart health, skin, and aids in weight management.",
+    "usage": "Eaten as a fruit or used in salads and spreads.",
+    "disadvantages": "High in calories; excessive consumption may cause weight gain.",
+    "health_details": "Rich in healthy monounsaturated fats and Vitamin E.",
+    "video_link": "https://www.youtube.com/results?search_query=avocado+health+benefits+medicinal"
+  },
+  "Basale": {
+    "scientific_name": "Basella alba",
+    "benefits": "Relieves constipation, cools the body, and boosts immunity.",
+    "usage": "Cooked as greens; mucilage can be used for skin care.",
+    "disadvantages": "People with kidney stones should limit intake (high in oxalates).",
+    "health_details": "Rich in iron, calcium, and Vitamins A and C.",
+    "video_link": "https://www.youtube.com/results?search_query=basale+basella+alba+health+benefits"
+  },
+  "Betel_Nut": {
+    "scientific_name": "Areca catechu",
+    "benefits": "Traditionally used as a digestive aid and mouth freshener.",
+    "usage": "Nut is chewed with betel leaf after meals.",
+    "disadvantages": "Highly addictive; long-term use causes oral cancer and stained teeth.",
+    "health_details": "Contains arecoline, which stimulates saliva production.",
+    "video_link": "https://www.youtube.com/results?search_query=betel+nut+areca+catechu+uses"
+  },
+  "Geranium": {
+    "scientific_name": "Pelargonium graveolens",
+    "benefits": "Reduces anxiety, balances hormones, and improves skin health.",
+    "usage": "Essential oil is used in aromatherapy; leaves can be made into tea.",
+    "disadvantages": "May cause skin rash in sensitive individuals.",
+    "health_details": "Has antibacterial and anti-inflammatory properties.",
+    "video_link": "https://www.youtube.com/results?search_query=geranium+pelargonium+medicinal+benefits"
+  },
+  "Nithyapushpa": {
+    "scientific_name": "Catharanthus roseus",
+    "benefits": "Used in cancer treatment and controlling blood sugar and pressure.",
+    "usage": "Flowers and leaves can be made into a decoction.",
+    "disadvantages": "May affect the nervous system; use only under medical supervision.",
+    "health_details": "Contains vincristine and vinblastine, powerful anti-cancer alkaloids.",
+    "video_link": "https://www.youtube.com/results?search_query=nithyapushpa+vinca+rosea+medicinal+uses"
+  },
+  "Raktachandini": {
+    "scientific_name": "Bixa orellana",
+    "benefits": "Used for treating fever, skin diseases, and digestive problems.",
+    "usage": "Seed paste is used externally; leaves are made into decoction.",
+    "disadvantages": "Excessive consumption may lower blood pressure dangerously.",
+    "health_details": "Rich in carotenoids with strong antioxidant capacity.",
+    "video_link": "https://www.youtube.com/results?search_query=bixa+orellana+annatto+medicinal+uses"
+  },
+  "Wood_sorel": {
+    "scientific_name": "Oxalis corniculata",
+    "benefits": "Relieves fever, mouth sores, and urinary disorders.",
+    "usage": "Fresh leaves can be eaten raw or made into juice.",
+    "disadvantages": "People with kidney stones or rheumatism should avoid it (high in oxalic acid).",
+    "health_details": "Has antiseptic and astringent properties.",
+    "video_link": "https://www.youtube.com/results?search_query=wood+sorrel+oxalis+corniculata+medicinal+benefits"
+  }
+}
